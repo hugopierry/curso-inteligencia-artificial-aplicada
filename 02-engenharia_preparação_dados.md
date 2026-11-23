@@ -51,9 +51,9 @@
 
 ### 5. Estatística
 
-- [ ] Média.
-- [ ] Mediana.
-- [ ] Desvio padrão.
+- [x] Média.
+- [x] Mediana.
+- [x] Desvio padrão.
 
 ### 6. Correlação e distribuição
 
