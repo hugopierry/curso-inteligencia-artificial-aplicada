@@ -29,3 +29,4 @@ print("\nEstatísticas de salários R$: ")
 print(f"\nMédia: R$ {media:,.2f}".replace(",", "X").replace(".", ",").replace("X", "."))
 print(f"Mediana: R$ {mediana:,.2f}".replace(",", "X").replace(".", ",").replace("X", "."))
 print(f"Desvio padrão: R$ {desvio:,.2f}".replace(",", "X").replace(".", ",").replace("X", "."))
+

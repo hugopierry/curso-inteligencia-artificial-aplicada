@@ -57,8 +57,8 @@
 
 ### 6. Correlação e distribuição
 
-- [ ] Análise de correlação.
-- [ ] Distribuição dos dados.
+- [X] Análise de correlação.
+- [X] Distribuição dos dados.
 
 ### 7. Visualização com Matplotlib
 
