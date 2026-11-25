@@ -62,8 +62,8 @@
 
 ### 7. Visualização com Matplotlib
 
-- [ ] Construção de gráficos.
-- [ ] Visualização e interpretação dos dados.
+- [X] Construção de gráficos.
+- [X] Visualização e interpretação dos dados.
 
 ---
 
