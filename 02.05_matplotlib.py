@@ -14,9 +14,9 @@
 import matplotlib.pyplot as plt
 
 x = [1,2,3,4,5] # horizontal
-# y = [1,4,9,16,25] # vertical 
+y = [1,4,9,16,25] # vertical 
 
-# plt.plot(x, y)
+plt.plot(x, y)
 plt.show()
 
 #======================================================================================
@@ -50,8 +50,8 @@ plt.ylabel('Valores')
 plt.title('Gráfico de Barras')
 plt.show()
 
-#======================================================================================
-# Gráficos de Dispersão
+# #======================================================================================
+# # Gráficos de Dispersão
 
 x = [1, 2, 3, 4, 5]
 y = [2, 4, 6, 8, 10]
@@ -96,3 +96,22 @@ plt.show()
 # um único gráfico ocupando a figura toda.
 
 # Equivale a escrever fig.add_subplot(1, 1, 1).
+
+#======================================================================================
+# Gráfico de Pizza
+categoria = ['Medicamentos', 'Perfumaria', 'Correlatos', 'Alimentos e conveniência']
+valores = [40,30,20,10]
+
+plt.pie(
+    valores,
+    labels=categoria,
+    autopct='%1.1f%%',
+    startangle =90
+)
+plt.title("Distribuição de recebimento")
+plt.show()
+
+# Elemento	Significado
+# autopct	Define a formatação dos percentuais exibidos
+# %1.1f	Exibe um número decimal com uma casa após a vírgula
+# %%	Exibe o símbolo de porcentagem (%)
