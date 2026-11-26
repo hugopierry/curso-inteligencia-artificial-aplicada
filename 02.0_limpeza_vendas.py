@@ -73,6 +73,17 @@ print(df['id_cliente'].str.contains(r'^\s|\s$', na=False).sum())
 print(df['produto'].str.contains(r'^\s|\s$', na= False).sum())
 print(df['valor_compra'].str.contains(r'^\s|\s$', na= False).sum())
 
+# O que significa r'^\s|\s$'?
+# Aqui temos uma expressão regular (Regex).
+
+# | Elemento | Significado |
+# |---|---|
+# | r | Indica uma string raw (bruta). |
+# | ^ | Início do texto. |
+# | \s | Espaço em branco. |
+# | | | OU. |
+# | $ | Final do texto. |
+
 print("\nRemovendo valor negativo")
 
 df['valor_compra'] = df['valor_compra'].str.replace("R$", '', regex=False).str.strip()
@@ -91,7 +102,7 @@ print(df[df['valor_compra'] < 0])
 df.loc[df['valor_compra'] < 0, 'valor_compra'] = 0
 print(df['valor_compra'].head(10))
 
-print('##############################')
+
 print("Valores nulos:", df['valor_compra'].isnull().sum())
 print(df[df['valor_compra'].isnull()])
 # localiza um valor que não é número (Not a Number)
@@ -129,5 +140,6 @@ print(df.head(60))
 df['id_cliente'] = pd.to_numeric(df['id_cliente']).astype(int)
 
 df.to_excel(r"C:\Users\hugop\OneDrive\Desktop\Curso Inteligência Artificial aplicada\\vendas_tratada.xlsx", index= False)
+# utiliza o caminho completo do arquivo para não gerar erro ao executar o programa via dafaul com botão direito
 print("✔ Arquivo tratado com sucesso!")
 input("\n\nPressione ENTER para finalizar...")

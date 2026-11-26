@@ -10,7 +10,7 @@
 
 
 import pandas as pd
-
+# merge une as duas planilhas usando como chave, 'id_produto'
 produtos = pd.DataFrame({
     "id_produto": [1,2,3,4],
     "nome": ["Parafuso","Porca","Arruela","Prego"]
@@ -31,6 +31,7 @@ print("="*30)
 
 print("inner: só o que existe nos dois (padrão)\n")
 print(pd.merge(produtos, estoque, on='id_produto', how="inner"))
+
 
 print("="*30)
 print("left: tudo de produtos + o que casar do estoque")
