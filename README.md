@@ -1,21 +1,21 @@
-# Análise de Dados e IA Aplicada
+# Formação em IA e Análise de Dados
 
 Plano de estudos para resolver problemas de logística e estoque com dados, automação e inteligência artificial.
 
 ## Grade curricular
 
-Cerca de 36 semanas, estimando 2 horas por dia, 5 dias por semana.
+Sem prazo fixo: avanço de fase quando cumpro os critérios abaixo.
 
-| Fase | Semanas | Disciplinas | Entrega | Status |
-| --- | --- | --- | --- | --- |
-| 1. Base | 1 a 6 | Excel, lógica e SQL | Indicadores de recebimento | ⬜ |
-| 2. Análise | 7 a 14 | Python, Pandas, NumPy, Matplotlib, estatística, EDA | Análise de estoque com conclusões | ⬜ |
-| 3. Visualização | 15 a 18 | Power BI, modelagem, DAX | Dashboard de logística | ⬜ |
-| 4. Integração | 19 a 22 | APIs, automação, logs, pipelines | Relatório automático | ⬜ |
-| 5. IA generativa | 23 a 27 | Fundamentos de IA, LLMs, prompts, JSON, embeddings, RAG | Assistente que consulta documentos fictícios | ⬜ |
-| 6. IA na análise | 28 a 30 | Anomalias e interpretação automática de indicadores | Alerta de anomalias no estoque | ⬜ |
-| 7. Machine Learning | 31 a 36 | Regressão, classificação, Random Forest, validação | Previsão de demanda | ⬜ |
-| Opcional | +3 | Redes neurais, TensorFlow, Keras | Experimento simples | ⬜ |
+| Fase | Disciplinas | Entrega | Status |
+| --- | --- | --- | --- |
+| 1. Base | Excel, lógica e SQL | Indicadores de recebimento | ⬜ |
+| 2. Análise | Python, Pandas, NumPy, Matplotlib, estatística, EDA | Análise de estoque com conclusões | ⬜ |
+| 3. Visualização | Power BI, modelagem, DAX | Dashboard de logística | ⬜ |
+| 4. Integração | APIs, automação, logs, pipelines | Relatório automático | ⬜ |
+| 5. IA generativa | Fundamentos de IA, LLMs, prompts, JSON, embeddings, RAG | Assistente que consulta documentos fictícios | ⬜ |
+| 6. IA na análise | Anomalias e interpretação automática de indicadores | Alerta de anomalias no estoque | ⬜ |
+| 7. Machine Learning | Regressão, classificação, Random Forest, validação | Previsão de demanda | ⬜ |
+| Opcional | Redes neurais, TensorFlow, Keras | Experimento simples | ⬜ |
 
 ## Metodologia
 
