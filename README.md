@@ -8,7 +8,7 @@ Sem prazo fixo: avanço de fase quando cumpro os critérios abaixo.
 
 | Fase | Disciplinas | Entrega | Status |
 | --- | --- | --- | :---: |
-| 1. Base | Excel, lógica e SQL | Indicadores de recebimento | ⬜ |
+| 1. Base | Excel, lógica e SQL | Indicadores de recebimento | 🟨 |
 | 2. Análise | Python, Pandas, NumPy, Matplotlib, estatística, EDA | Análise de estoque com conclusões | ⬜ |
 | 3. Visualização | Power BI, modelagem, DAX | Dashboard de logística | ⬜ |
 | 4. Integração | APIs, automação, logs, pipelines | Relatório automático | ⬜ |
