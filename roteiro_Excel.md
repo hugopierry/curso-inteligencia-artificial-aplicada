@@ -4,7 +4,7 @@
 |---|---|---|
 | 1 | SOMA, MÉDIA, MÍNIMO, MÁXIMO, CONT.NÚM, CONT.VALORES | [x] |
 | 2 | SE, E, OU | [X] |
-| 3 | SEERRO, CONT.SE, CONT.SES | [ ] |
+| 3 | SEERRO, CONT.SE, CONT.SES | [X] |
 | 4 | SOMASE, SOMASES, ARRED | [ ] |
 | 5 | PROCV | [ ] |
 | 6 | ÍNDICE, CORRESP, MÉDIASE, MÉDIASES | [ ] |
