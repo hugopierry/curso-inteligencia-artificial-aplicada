@@ -5,7 +5,7 @@
 | 1 | SOMA, MÉDIA, MÍNIMO, MÁXIMO, CONT.NÚM, CONT.VALORES | [✅] |
 | 2 | SE, E, OU | [✅] |
 | 3 | SEERRO, CONT.SE, CONT.SES | [✅] |
-| 4 | SOMASE, SOMASES, ARRED | [🟨] |
+| 4 | SOMASE, SOMASES, ARRED | [✅] |
 | 5 | PROCV | [⬜] |
 | 6 | ÍNDICE, CORRESP, MÉDIASE, MÉDIASES | [⬜] |
 | 7 | SOMARPRODUTO, SES | [⬜] |
@@ -17,4 +17,4 @@
 | 13 | ORDEM, SUBTOTAL, TEXTO, VALOR | [⬜] |
 | 14 | ÚNICO, FILTRAR, CLASSIFICAR, ÉERRO, ÉNÚM | [⬜] |
 
-Legenda: ⬜ a fazer · 🟨 em andamento · ✅ publicado
+Legenda: ⬜ A estudar · 🟨 Em andamento · ✅ Concluído ·
