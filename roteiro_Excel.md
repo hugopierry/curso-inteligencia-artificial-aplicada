@@ -16,3 +16,5 @@
 | 12 | MED, MODO, DESVPAD, MAIOR, MENOR | [⬜] |
 | 13 | ORDEM, SUBTOTAL, TEXTO, VALOR | [⬜] |
 | 14 | ÚNICO, FILTRAR, CLASSIFICAR, ÉERRO, ÉNÚM | [⬜] |
+
+Legenda: ⬜ a fazer · 🟨 em andamento · ✅ publicado
