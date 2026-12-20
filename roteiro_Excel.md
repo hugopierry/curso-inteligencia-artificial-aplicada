@@ -6,7 +6,7 @@
 | 2 | SE, E, OU | [✅] |
 | 3 | SEERRO, CONT.SE, CONT.SES | [✅] |
 | 4 | SOMASE, SOMASES, ARRED | [✅] |
-| 5 | PROCV | [🟨] |
+| 5 | PROCV | [✅] |
 | 6 | ÍNDICE, CORRESP, MÉDIASE, MÉDIASES | [⬜] |
 | 7 | SOMARPRODUTO, SES | [⬜] |
 | 8 | HOJE, DATA, DIAS, DIATRABALHO, DATADIF | [⬜] |
