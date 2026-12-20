@@ -11,10 +11,13 @@
 | 7 | SOMARPRODUTO, SES | [⬜] |
 | 8 | HOJE, DATA, DIAS, DIATRABALHO, DATADIF | [⬜] |
 | 9 | ESQUERDA, DIREITA, EXT.TEXTO, LOCALIZAR | [⬜] |
-| 10 | CONCATENAR, SUBSTITUIR, ARRUMAR, MAIÚSCULA, PRI.MAIÚSCULA | [⬜] |
+| 10 | CONCAT, UNIR.TEXTO, SUBSTITUIR, ARRUMAR, MAIÚSCULA, PRI.MAIÚSCULA | [⬜] |
 | 11 | PROCX | [⬜] |
-| 12 | MED, MODO, DESVPAD, MAIOR, MENOR | [⬜] |
-| 13 | ORDEM, SUBTOTAL, TEXTO, VALOR | [⬜] |
+| 12 | MED, MAIOR, MENOR | [⬜] |
+| 13 | SUBTOTAL, TEXTO, VALOR | [⬜] |
 | 14 | ÚNICO, FILTRAR, CLASSIFICAR, ÉERRO, ÉNÚM | [⬜] |
+| 15 | **Tabela dinâmica** (vendas por mês e por região) | [⬜] |
+| 16 | **Gráficos + formatação condicional** | [⬜] |
+| 17 | **Remover duplicados, texto para colunas, validação de dados** | [⬜] |
 
 Legenda: ⬜ A estudar · 🟨 Em andamento · ✅ Concluído ·
