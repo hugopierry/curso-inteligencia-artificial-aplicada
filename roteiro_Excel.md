@@ -1,4 +1,4 @@
-# Excel e LibreOffice Calc — Cronograma de 14 dias
+# Excel e LibreOffice Calc — Cronograma de 17 dias
 
 | Dia | Funções | Concluído |
 |---|---|---|
@@ -7,7 +7,7 @@
 | 3 | SEERRO, CONT.SE, CONT.SES | [✅] |
 | 4 | SOMASE, SOMASES, ARRED | [✅] |
 | 5 | PROCV | [✅] |
-| 6 | ÍNDICE, CORRESP, MÉDIASE, MÉDIASES | [🟨] |
+| 6 | ÍNDICE, CORRESP, MÉDIASE, MÉDIASES | [✅] |
 | 7 | SOMARPRODUTO, SES | [⬜] |
 | 8 | HOJE, DATA, DIAS, DIATRABALHO, DATADIF | [⬜] |
 | 9 | ESQUERDA, DIREITA, EXT.TEXTO, LOCALIZAR | [⬜] |
@@ -20,4 +20,4 @@
 | 16 | **Gráficos + formatação condicional** | [⬜] |
 | 17 | **Remover duplicados, texto para colunas, validação de dados** | [⬜] |
 
-Legenda: ⬜ A estudar · 🟨 Em andamento · ✅ Concluído ·
+Legenda: ⬜ A estudar · 🟨 Em andamento · ✅ Concluído 
