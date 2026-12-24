@@ -19,5 +19,6 @@
 | 15 | **Tabela dinâmica** (vendas por mês e por região) | [⬜] |
 | 16 | **Gráficos + formatação condicional** | [⬜] |
 | 17 | **Remover duplicados, texto para colunas, validação de dados** | [⬜] |
+| 18 | **Projeto final:** desempenho do recebimento | [⬜] |
 
 Legenda: ⬜ A estudar · 🟨 Em andamento · ✅ Concluído 
