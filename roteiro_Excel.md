@@ -13,7 +13,7 @@
 | 9 | ESQUERDA, DIREITA, EXT.TEXTO, LOCALIZAR | [✅] |
 | 10 | CONCAT, UNIR.TEXTO, SUBSTITUIR, ARRUMAR, MAIÚSCULA, PRI.MAIÚSCULA | [✅] |
 | 11 | PROCX | [✅] |
-| 12 | MED, MAIOR, MENOR | [🟨] |
+| 12 | MED, MAIOR, MENOR | [✅] |
 | 13 | SUBTOTAL, TEXTO, VALOR | [⬜] |
 | 14 | ÚNICO, FILTRAR, CLASSIFICAR, ÉERRO, ÉNÚM | [⬜] |
 | 15 | **Tabela dinâmica** (vendas por mês e por região) | [⬜] |
