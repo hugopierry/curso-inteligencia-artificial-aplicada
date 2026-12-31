@@ -15,8 +15,8 @@
 | 11 | PROCX | [✅] |
 | 12 | MED, MAIOR, MENOR | [✅] |
 | 13 | SUBTOTAL, TEXTO, VALOR | [✅] |
-| 14 | ÚNICO, FILTRAR, CLASSIFICAR, ÉERRO, ÉNÚM | [✅] |
-| 15 | **Tabela dinâmica** (vendas por mês e por região) | [🟨] |
+| 14 | ÚNICO, FILTRAR, CLASSIFICAR, ÉERRO, ÉNÚM | [✅✅] |
+| 15 | **Tabela dinâmica** (quantidade por fornecedor e status, com percentuais) | [✅] |
 | 16 | **Gráficos + formatação condicional** | [🟨] |
 | 17 | **Remover duplicados, texto para colunas, validação de dados** | [🟨] |
 | 18 | **Projeto final:** desempenho do recebimento | [🟨] |
